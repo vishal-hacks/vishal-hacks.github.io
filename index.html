@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Vishal Rakhonde | Python Full Stack Developer</title>
+<link rel="stylesheet" href="style.css">
+<header><div class="wrap bar"><a class="logo" href="#home"><b>&lt;/&gt;</b> Vishal<span>.</span></a><nav><a href="#home">Home</a><a href="#project">Project</a><a href="#skills">Skills</a><a href="#about">About</a></nav><a class="btn" href="#contact">Get in touch</a></div></header>
+<main>
+<section id="home"><div class="wrap hero"><div>
+<div class="avail"><i></i> Open to work</div>
+<h1>Vishal Rakhonde</h1><h2>Python Full Stack Developer</h2>
+<p>I build web applications with Python, MySQL and JavaScript. My latest project brings employee records, attendance and payroll into one dashboard.</p>
+<div class="actions"><a class="btn" href="#project">View project</a><a class="btn white" download href="Vishal_Rakhonde_Resume.pdf"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download resume</a></div>
+<div class="social"><a href="https://github.com/vishal-hacks" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M9 22v-4c-4 1-4-2-6-3m12 7v-4a4 4 0 0 0-1-3c4-.5 7-2 7-7a6 6 0 0 0-2-4V1l-4 2a14 14 0 0 0-6 0L5 1v3a6 6 0 0 0-2 4c0 5 3 6.5 7 7a4 4 0 0 0-1 3"/></svg></a><a href="https://www.linkedin.com/in/vishal-rakhonde-0738a13a1/" aria-label="LinkedIn"><strong>in</strong></a><em></em><svg viewBox="0 0 24 24"><path d="M20 10q0 4-8 12Q4 14 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Pune, India</div>
+</div><div class="portrait"><img src="vishal.webp" alt="Vishal Rakhonde"><b>&lt;/&gt;</b></div></div></section>
+<section id="project"><div class="wrap"><small>Featured project</small><h2>SmartEMS</h2>
+<div class="grid"><div><h3>Employee Management System</h3><p>I built SmartEMS so HR teams can maintain employee records, managers can review attendance and leave, and accounts staff can calculate monthly pay.</p><p>Role-based access separates responsibilities. Monthly reports can be exported as CSV files.</p><div class="tags">Python FastAPI MySQL HTML CSS JavaScript</div><a class="btn" href="https://github.com/vishal-hacks/SmartEMS_V2">View on GitHub</a></div>
+<div class="gallery"><button id="zoom" aria-label="Enlarge screenshot"><img id="shot" src="0.webp" alt="Admin dashboard"></button><div id="tabs"></div></div></div></div></section>
+<section id="skills"><div class="wrap"><small>Technical skills</small><h2>My toolkit</h2><div class="skills">
+<div><h3>Backend</h3>Python, Django, Django REST Framework, FastAPI</div><div><h3>Frontend</h3>HTML, CSS, JavaScript</div><div><h3>Database</h3>SQL, MySQL, CRUD operations</div><div><h3>APIs & access</h3>REST APIs, JSON, authentication and authorization</div><div><h3>Programming</h3>Object-oriented programming and exception handling</div><div><h3>Tools</h3>VS Code, GitHub, MySQL Workbench</div></div></div></section>
+<section id="about"><div class="wrap grid"><div><small>About me</small><h2>Based in Pune</h2><p>I'm a BCA graduate looking for my first full-stack role. I enjoy working through the details of a workflow, from the fields someone fills in to the data a monthly report needs.</p><p>I speak English, Hindi and Marathi.</p></div><div><h3>Bachelor of Computer Applications</h3>Shivraj College · 2026 · 67.1%<p>Dr. Babasaheb Ambedkar Marathwada University</p><hr><h3>Python Full Stack Development</h3>Naresh IT Technologies · Six-month certificate</div></div></section>
+<section id="contact"><div class="wrap grid"><div><small>Contact</small><h2>Get in touch</h2><p>I'm available for full-time roles and internships across India, including on-site, remote and hybrid positions.</p><a href="mailto:rakhondevishal369@gmail.com">rakhondevishal369@gmail.com</a><br><a href="tel:+918999442095">+91 89994 42095</a><br><a href="https://www.linkedin.com/in/vishal-rakhonde-0738a13a1/">LinkedIn</a></div>
+<form action="https://formsubmit.co/rakhondevishal369@gmail.com" method="post"><label>Name<input name="name" required autocomplete="name"></label><label>Email<input type="email" name="email" required autocomplete="email"></label><label>Message<textarea name="message" rows="4" required></textarea></label><button class="btn">Send message</button></form></div></section></main>
+<dialog><button id="close">Close</button><img id="large" alt=""></dialog>
+<script>
+const q=s=>document.querySelector(s),shot=q('#shot'),dlg=q('dialog');
+q('.tags').innerHTML=q('.tags').innerText.split(' ').map(t=>'<span>'+t+'</span>').join('');
+['Dashboard','Login','Employees','Users','Payroll','Reports'].forEach((name,i)=>{
+const b=document.createElement('button');b.textContent=name;b.onclick=()=>{shot.src=i+'.webp';shot.alt='SmartEMS '+name;document.querySelectorAll('#tabs button').forEach(el=>el.setAttribute('aria-pressed',el===b))};q('#tabs').append(b);if(!i)b.click()});
+q('#zoom').onclick=()=>{q('#large').src=shot.src;q('#large').alt=shot.alt;dlg.showModal()};q('#close').onclick=()=>dlg.close();
+function mark(){document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('active',a.hash===(location.hash||'#home')))}mark();onhashchange=mark;
+</script></html>
